@@ -1,0 +1,23 @@
+{
+  "app_name": "Nukkad Games",
+  "config_version": 1,
+  "test_mode": true,
+  "banner_enabled": true,
+  "interstitial_enabled": true,
+  "rewarded_enabled": true,
+  "app_open_enabled": true,
+  "native_enabled": true,
+  "units": {
+    "banner": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial": "ca-app-pub-3940256099942544/1033173712",
+    "rewarded": "ca-app-pub-3940256099942544/5224354917",
+    "app_open": "ca-app-pub-3940256099942544/9257395921",
+    "native": "ca-app-pub-3940256099942544/2247696110"
+  },
+  "caps": {
+    "interstitial_every_n_matches": 2,
+    "min_interstitial_gap_sec": 120,
+    "no_ads_first_n_matches": 3,
+    "daily_rewarded_cap": 10
+  }
+}
