@@ -8,11 +8,11 @@
   "app_open_enabled": true,
   "native_enabled": true,
   "units": {
-    "banner": "ca-app-pub-3940256099942544/6300978111",
-    "interstitial": "ca-app-pub-3940256099942544/1033173712",
-    "rewarded": "ca-app-pub-3940256099942544/5224354917",
-    "app_open": "ca-app-pub-3940256099942544/9257395921",
-    "native": "ca-app-pub-3940256099942544/2247696110"
+    "banner": "ca-app-pub-4787032791001385/1680454035",
+    "interstitial": "ca-app-pub-4787032791001385/1124407493",
+    "rewarded": "ca-app-pub-4787032791001385/1124407493",
+    "app_open": "ca-app-pub-4787032791001385/4105794057",
+    "native": "ca-app-pub-4787032791001385/4025903001"
   },
   "caps": {
     "interstitial_every_n_matches": 2,
